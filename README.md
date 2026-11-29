@@ -114,7 +114,7 @@ Right-click the Google Messages icon in the System Tray (bottom-right near the c
 ## 📜 Disclaimer
 
 This is an independent, open-source project and is not affiliated with, endorsed by, or sponsored by Google LLC. Google Messages is a trademark of Google LLC.
-
+Google please don't sue me 🙏🙏🙏
 ---
 
 ## 📄 License
